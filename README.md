@@ -10,6 +10,10 @@ The dock clerk thanks you for donating your shuttle’s only drive to the refuge
 
 For a blind take give the AI **only the player brief**. Frame the scene yourself. Comment on a choice when useful. [Keep a few observations](workshop/field-notes.md) about what happened and why. Do not feed the player the private encounter notes.
 
+**[Read The Volunteer in play](workshop/the-volunteer-in-play.md)** · A worked session in the repair bay, with a read-aloud opening, table dialogue, six Outcome plays and the Storyteller’s reasoning. The closing notes cover a rule-of-cool bargain and ways to run a different take. Contains spoilers.
+
+[Illustrated example of play](workshop/The-Volunteer-Example-of-Play.pdf) · [Spoiler-free player handout](workshop/The-Volunteer-Player-Handout.pdf) · [Repair bay map](workshop/repair-bay-plan.svg)
+
 The earlier berth dispute survives as a design comparison. The [new draft](docs/authoring.md) starts with the genre, the fun of playing and a reason this particular crew is involved. [Which styles of play does it invite?](references/player-motivations.md)
 
 [Start with your own idea](workshop/First-Playtest.md) · [Try the rescue](workshop/rehearse.md) · [See the screen studies](docs/Mighty-Decks-Table-Studies.pdf)
@@ -58,6 +62,6 @@ Attach [First-Playtest.md](workshop/First-Playtest.md) to a fresh chat and say *
 
 ## Current checkpoint
 
-One text rehearsal with a human Storyteller and an AI player is complete. The [checklist](CHECKLIST.md) tracks the debrief and remaining tests. The next workshop starts with a small authoring decision, then puts the author in the player’s seat opposite an AI Storyteller. An AI teammate can join a separate take. Group spotlight, shared-microphone play and two-hour pacing still need table tests.
+One text rehearsal with a human Storyteller and an AI player has been played, debriefed and adapted into a teaching example. The [checklist](CHECKLIST.md) tracks the remaining tests. The next workshop starts with a small authoring decision, then puts the author in the player’s seat opposite an AI Storyteller. An AI teammate can join a separate take. Group spotlight, shared-microphone play and two-hour pacing still need table tests.
 
 For ongoing work, see [project instructions](AGENTS.md). The source documents and artwork belong to the owner or their respective creators. This snapshot includes the play materials, public references and revised screen studies. It omits private source links, personal records and the history of the original working archive. Keep live notes outside version control.

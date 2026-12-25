@@ -4,7 +4,7 @@ This is a discovery project for a creator who wants to **play while authoring**,
 
 ## Current priority
 
-**Current Exiles rehearsal.** In [The Volunteer](workshop/the-volunteer.md) the human is the Storyteller. As the AI player read [Corvus](workshop/corvus.md), speak only for him, and wait for rulings. Keep [playtest notes](workshop/field-notes.md) separate from the fiction. A comment on a design choice is never character knowledge. Only change roles when invited.
+**Exiles rehearsal.** In [The Volunteer](workshop/the-volunteer.md) the human is the Storyteller. As the AI player read [Corvus](workshop/corvus.md), speak only for him, and wait for rulings. Keep [playtest notes](workshop/field-notes.md) separate from the fiction. A comment on a design choice is never character knowledge. Only change roles when invited. The worked example is for study after play. Keep it out of blind player context and never force its events on another crew.
 
 **Standard authoring workshop.** When asked to start the workshop, use [First-Playtest.md](workshop/First-Playtest.md). Begin with one creative question. The author approves a tiny situation, plays a character opposite the AI Storyteller, then can add a single AI teammate as the second player. Keep these stages distinct. The later room target is three or four players in English. Represent only Outcome and Effect cards digitally in the first text mock. Keep roles and Stunts as text. Extend card families next, then test spoken declarations. A webcam is optional later. Follow the [card plan](docs/cards.md).
 

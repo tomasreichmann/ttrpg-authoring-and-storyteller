@@ -88,3 +88,5 @@ This is a private checklist for the author. Do not recite a menu. Each row chang
 Use [the role instructions](corvus.md). Stop at the opening. The Storyteller owns every NPC line, reveal, timing decision and ruling. The proposed starting state can be amended before play. [Record findings privately](field-notes.md).
 
 For another workshop, replace the prison, the ship or the bond. Preserve a resource the party depends on, another party with a real claim and a pressure that changes the players’ options. If swapping the crew for anonymous bystanders leaves the scene unchanged, revisit the hook.
+
+**After play** · [The Volunteer in play](the-volunteer-in-play.md) shows how a Storyteller adapted this premise in a repair bay. The worked example contains spoilers and its own timing. Start a fresh crew from the opening they chose.

@@ -48,6 +48,8 @@ This is proposed product vocabulary. [Mighty Decks rules and exceptions](../refe
 | Effect / Effect card | Magnitude of an outcome / a tracked condition or advantage. | Two Effect can achieve an objective. They do not automatically mean two Injury. |
 | Stunt / progression / development | A particular ability / a durable gain or change in options / what a character reveals or becomes. | Learning Tinkerer, gaining access to a berth and forgiving a rival have different meanings. Track each separately. |
 | Meta / table talk | Conversation outside the fiction about rules, comfort, plans or the medium. | “Could I spend one?” leaves Fuel unchanged. A spoken declaration needs context. |
+| Rule of cool | The table can bend a rule to make an exceptional character moment possible. | A harmless flourish can be free. If the exception grants unusual power, discuss a bargain before resolving it. |
+| Storyteller bargain | A specific exception offered in return for a cost or risk the player can accept or decline. | The character may be negotiating with an NPC at the same time. Keep that deal distinct from the [table agreement](table.md#rule-of-cool-and-bargaining). |
 | Retcon / correction / rewind | A deliberate change to established fiction / repair of a mistaken record / return to a prior point. | Check affected owners, restore dependent facts and state what still stands. Heard secrets cannot be unheard. |
 
 ## What keeps choice real

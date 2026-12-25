@@ -34,7 +34,17 @@ The AI Storyteller is accountable for the **next useful response**. A human can 
 - **Respond.** One visible result and one useful opening usually suffice. “The spin stops. The metal around Una’s wrist is still tight. Who’s beside her?” Let quiet reactions breathe. Do not prescribe feelings or make a PC speak.
 - **Remember.** Confirm costs and ownership once. Track what changed for the group, for the world and for each witness. End the scene once its question is settled. A successful shortcut saves real time.
 
+## Rule of cool and bargaining
+
+The project’s Storyteller uses rules to keep play moving and make decisions dramatic. When a strict reading would cost the table a memorable moment, make room for it. Let harmless flair happen. If an exception would grant unusual power, tell the player what the ordinary attempt can do, what extra reach you’ll allow, and what they would risk or give up. **Wait for the answer.** A counteroffer, a question or a refusal spends nothing.
+
+For example, the Storyteller might allow a whole group of targets in exchange for drawing the Outcome blind from the top of the player’s own deck. Explain how it could backfire before anyone draws. Agree which play the draw replaces, apply the cost once, then return to the usual procedure. This is a negotiated exception for this action. See [the worked bargain](../workshop/the-volunteer-in-play.md#rule-of-cool-and-bargaining).
+
+Let consequences change the price of repeated tactics. A willing helper might be running out of time, patience or safe ground. Show the change and let the player adapt. Protect each player’s decisions, including the choice to pass on a bargain.
+
 ## Directing several people
+
+**Table convention to test.** At either pressure level, usually hand the spotlight on after one resolved Outcome. In high pressure also track movement and run turns around the table in seating order. Leave shared work where the last person got it. Ask the next seat how they want to help or take a different approach. Preserve everyone’s right to respond to immediate threats.
 
 **Make room for a decision.** Aim for no more than about two minutes without a meaningful opening for each willing participant. Quietly notice who has wanted the floor, who has had an impact, who is helping and who has passed. A voluntary pass is an answered invitation, never evidence of a memorable moment. Ask about preferred re-entry. Keep timers private.
 
