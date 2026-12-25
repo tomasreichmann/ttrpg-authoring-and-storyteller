@@ -1,6 +1,6 @@
 # Discovery checklist
 
-**Checkpoint · 25 December 2026.** A tick means a document or exercise exists and its stated checks were performed. The current trial is [Corvus with a human Storyteller](workshop/corvus.md). The user’s choices about order, language, table size and cards are recorded in [intent](docs/intent.md).
+**Checkpoint · 25 December 2026.** A tick means a document or exercise exists and its stated checks were performed. The [human-led rehearsal](workshop/corvus.md) has reached debrief. The user’s choices about order, language, table size and cards are recorded in [intent](docs/intent.md).
 
 ## Deliverables and how they were checked
 
@@ -33,9 +33,10 @@ Research assignments were split among craft, actual play, and module comparison.
 - [x] Compare [player motivations](references/player-motivations.md), including limits on prevalence claims, with multiple solutions and different outcomes. Keep a fighting option alongside consent, deception, coercion, stealth, technical ingenuity and refusal.
 - [x] Keep the first eight design studies as comparisons and add two showing the revised scene. Exclude private save references from the public tree.
 
-## Open evidence, in order
+## Rehearsal and open evidence
 
-- [ ] **0B** Play as Corvus opposite a human Storyteller. Capture stated reasons and observed consequences separately. No finding about live play until it occurs.
+- [x] **0B** Complete one text rehearsal with a human Storyteller and one AI player. Separate the Storyteller’s comments from player observations. Reconcile the Outcome deck and check condition costs against the declared stakes. Keep the play record private.
+- [ ] **Debrief** Clarify open rulings with the Storyteller. Choose one change to test before revising the public encounter. Group spotlight, voice and timing remain untested.
 
 - [ ] **1A** Ask the author for one idea. Offer a pitch and six lines. Time the preparation they willingly do. Record what feels like work.
 - [ ] **1B** The author plays solo with the AI Storyteller. Use digital Outcomes and Effects only. Keep the first meaningful result and any surprise.
@@ -46,4 +47,4 @@ Research assignments were split among craft, actual play, and module comparison.
 - [ ] **6–7** Compare a live short scene and then the two-hour cut against human facilitation. Inspect every participant’s opportunities, missed bids, memorable moment, felt change, enjoyment and desire to play again. Count all host interventions.
 - [ ] **Optional later** Compare face-up webcam recognition with spoken or manual entry. Keep it only if the table gains enough to justify setup and privacy costs.
 
-**Resume.** The player character has a name, Corvus. The human directs the scene. The AI makes a single in-character move and waits. Keep the actual checkpoint in private playtest notes.
+**Resume.** Finish the debrief before starting another scene. For the next [workshop](workshop/First-Playtest.md), begin with one idea. The human plays the first PC and the AI takes the Storyteller role once the opening is agreed. Keep each take separate.

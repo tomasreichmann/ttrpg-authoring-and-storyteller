@@ -4,7 +4,7 @@
 
 The dock clerk thanks you for donating your shuttle’s only drive to the refugee ferry. The signature is genuine. **Your shuttle signed.**
 
-## Try the current experiment
+## Try the human-led rehearsal
 
 [The Volunteer](workshop/the-volunteer.md) is a short space western set in *Exiles of the Hungry Void*. You run the world. The AI plays [Corvus](workshop/corvus.md), the exiled priest who taught the shuttle to make its own choices. The people aboard the ferry once saved your crew. Can you get them out without losing your home?
 
@@ -58,6 +58,6 @@ Attach [First-Playtest.md](workshop/First-Playtest.md) to a fresh chat and say *
 
 ## Current checkpoint
 
-The workshop is ready for a conversational trial. The reviewed source versions, desk checks and corrections are in [the checklist](CHECKLIST.md). **No human-playtest or hardware results yet.** The next useful evidence is how a human Storyteller responds to an independent PC, followed by whether the author enjoys the opposite role and what an AI teammate adds. Keep the three-line note for the later restart test. A working shared-mic storyteller is a later milestone.
+One text rehearsal with a human Storyteller and an AI player is complete. The [checklist](CHECKLIST.md) tracks the debrief and remaining tests. The next workshop starts with a small authoring decision, then puts the author in the player’s seat opposite an AI Storyteller. An AI teammate can join a separate take. Group spotlight, shared-microphone play and two-hour pacing still need table tests.
 
 For ongoing work, see [project instructions](AGENTS.md). The source documents and artwork belong to the owner or their respective creators. This snapshot includes the play materials, public references and revised screen studies. It omits private source links, personal records and the history of the original working archive. Keep live notes outside version control.
